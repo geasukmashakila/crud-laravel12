@@ -1,0 +1,100 @@
+/* --- 1. VARIABLE DECLARATIONS --- */
+:root {
+    --clr-primary: #7896ab; /* Biru cerah untuk tombol aksi */
+    --clr-dark: #2f4156;    /* Teks gelap */
+    --clr-light: #ffffff;   /* Background putih */
+    --clr-background: #f5efeb; /* Latar belakang halaman sangat terang */
+    --clr-border: #ced4da;  /* Warna border input */
+    --clr-focus: #dee2e6;   /* Warna saat input fokus */
+
+    --space-md: 20px;
+}
+
+/* --- 2. BASE STYLES & LAYOUT --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--clr-background);
+    margin: 0;
+    padding: var(--space-md);
+}
+
+.container {
+    max-width: 600px; /* Batasan lebar form */
+    margin: 40px auto;
+    background: var(--clr-light);
+    padding: 30px;
+    border-radius: 10px;
+    /* Shadow halus untuk efek floating */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    font-size: 28px;
+    color: var(--clr-dark);
+    margin-top: 0;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--clr-primary); /* Garis pemisah */
+}
+
+/* --- 3. FORM INPUT STYLES --- */
+.form-group {
+    margin-bottom: var(--space-md);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--clr-dark);
+    font-size: 15px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--clr-border);
+    border-radius: 6px;
+    box-sizing: border-box; /* Padding tidak menambah lebar total */
+    font-size: 15px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+textarea:focus {
+    border-color: var(--clr-primary);
+    /* Shadow lembut saat fokus */
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none; /* Hilangkan outline default browser */
+}
+
+textarea {
+    resize: vertical; /* Hanya izinkan resize vertikal */
+}
+
+/* --- 4. BUTTON STYLES --- */
+.form-actions {
+    margin-top: 30px;
+    text-align: right; /* Tombol di sisi kanan */
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn--primary {
+    background-color: var(--clr-primary);
+    color: var(--clr-light);
+}
+
+.btn--primary:hover {
+    background-color: #004d80; /* Sedikit lebih gelap saat hover */
+}
