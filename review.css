@@ -1,0 +1,214 @@
+/* --- 1. VARIABLE DECLARATIONS --- */
+:root {
+    /* Colors */
+    --clr-primary: #7896ab; /* Warna Biru Terang */
+    --clr-secondary: #f5efeb; /* Warna Background Kontak/Aksen Sangat Terang */
+    --clr-dark: #2f4156; /* Warna Teks Utama Gelap */
+    --clr-text-medium: #567cbd; /* Warna Teks Paragraph */
+    --clr-light: #ffffff; /* Warna Putih */
+
+    /* Typography */
+    --font-main: 'Arial', sans-serif;
+
+    /* Spacing */
+    --padding-sm: 40px;
+    --padding-md: 60px;
+    --padding-lg: 80px;
+}
+
+/* --- 2. BASE STYLES & RESET --- */
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    background-color: #f5efeb; /* Warna latar belakang halaman */
+    color: var(--clr-text-medium);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: var(--clr-dark);
+    line-height: 1.2;
+    margin-top: 0;
+}
+
+.section {
+    padding: var(--padding-md) var(--padding-lg);
+}
+
+.section__title {
+    font-size: 38px;
+    margin-bottom: 30px;
+    color: var(--clr-primary); /* Judul bagian menggunakan warna utama */
+}
+
+/* --- 3. UTILITY STYLES --- */
+.btn {
+    display: inline-block;
+    padding: 14px 40px;
+    background-color: var(--clr-primary);
+    color: var(--clr-light);
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn:hover {
+    background-color: #004d80; /* Sedikit lebih gelap saat hover */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* --- 4. HERO SECTION --- */
+.hero {
+    position: relative;
+    height: 100vh;
+    padding: var(--padding-lg);
+    
+    /* Gambar background */
+    background-image: url('/img/MOVING~1.JPG'); /* ganti dengan gambarmu */
+    background-size: cover;
+    background-position: center;
+    
+    display: flex; /* Menggunakan flex untuk menengahkan konten secara vertikal */
+    align-items: center;
+}
+
+/* Overlay putih transparan */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.75); /* Sedikit lebih opaque */
+    backdrop-filter: blur(1px);
+    z-index: 1;
+}
+
+.hero__content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    max-width: 1200px; /* Batasan lebar untuk desain clean look */
+    margin: 0 auto;
+}
+
+.hero__text {
+    max-width: 50%;
+    color: var(--clr-dark);
+}
+
+.hero__text h1 {
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    line-height: 1.0; /* Untuk tampilan lebih padat */
+}
+
+.hero__subtitle {
+    font-size: 16px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    color: var(--clr-primary); /* Warna subtitle */
+    font-weight: 500;
+}
+
+.hero__text p {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* --- 5. ABOUT SECTION --- */
+.about {
+    background: var(--clr-light);
+    color: var(--clr-primary);
+    background: var(--clr-secondary);
+}
+
+.about__title {
+    color: var(--clr-dark);
+}
+
+.about p {
+    font-size: 18px;
+    max-width: 800px;
+}
+
+.about__features {
+    margin-top: 20px;
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.about__features li {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+/* --- 6. CONTACT SECTION --- */
+.contact {
+    background: var(--clr-secondary); /* Latar belakang yang lebih terang */
+    color: var(--clr-dark);
+}
+
+.contact__title {
+    color: var(--clr-dark);
+}
+
+.contact__details {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.contact__info {
+    max-width: 50%;
+}
+
+.contact__info p {
+    font-size: 18px;
+}
+
+.contact__info strong {
+    display: block; /* Membuat nomor telepon dan alamat berada di baris baru */
+    margin-top: 10px;
+    font-size: 18px;
+    color: var(--clr-text-medium);
+}
+
+.contact__schedule {
+    background: var(--clr-light);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.contact__schedule h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: var(--clr-primary);
+}
+
+.contact__schedule p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* --- 7. FOOTER --- */
+.footer {
+    background-color: var(--clr-dark);
+    color: var(--clr-light);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 15px;
+}
+
+.footer p {
+    margin: 0;
+}

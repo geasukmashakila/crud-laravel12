@@ -1,0 +1,170 @@
+/* --- 1. VARIABLE DECLARATIONS (Clean Look Palette) --- */
+:root {
+    /* Warna Dasar */
+    --clr-dark: #2f4156; /* Hampir hitam */
+    --clr-text: #567cbd; /* Abu-abu gelap untuk teks */
+    --clr-light: #ffffff;
+    --clr-border: #dee2e6; /* Abu-abu sangat terang untuk border/pemisah */
+    
+    /* Warna Aksi (Primary, Secondary, Danger) */
+    --clr-primary: #7896ab; /* Biru terang untuk aksi utama/tambah */
+    --clr-secondary: #8fb3e2; /* Abu-abu untuk aksi sekunder/edit */
+    --clr-danger: #b18582; /* Merah untuk aksi hapus */
+
+    /* Jarak */
+    --space-xs: 8px;
+    --space-sm: 15px;
+    --space-md: 25px;
+}
+
+/* --- 2. BASE STYLES & LAYOUT --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5efeb; /* Latar belakang halaman sangat terang */
+    margin: 0;
+    padding: 30px 40px;
+    color: var(--clr-text);
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between; /* Pisahkan judul dan aksi */
+    align-items: center; /* Sejajarkan vertikal */
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dee2e6; /* Garis pemisah halus */
+}
+
+.page-title {
+    font-size: 32px;
+    color: var(--clr-dark);
+    margin: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Jarak antara tombol */
+}
+
+.link-home {
+    text-decoration: none;
+    color: var(--clr-primary);
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+.link-home:hover {
+    color: #004d80; /* Warna hover yang lebih gelap */
+}
+
+/* --- 3. BUTTON STYLES (Cleaned up) --- */
+.btn {
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid transparent; /* Border transparan untuk konsistensi tinggi */
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.btn--primary {
+    background: var(--clr-primary);
+    color: var(--clr-light);
+}
+
+.btn--secondary {
+    background: var(--clr-secondary);
+    color: var(--clr-light);
+}
+
+.btn--danger {
+    background: var(--clr-danger);
+    color: var(--clr-light);
+    border: none; /* Button element doesn't need border: none if it's already set to transparent */
+}
+
+/* Hover effects */
+.btn--primary:hover { background-color: #004d80; }
+.btn--secondary:hover { background-color: #31487a; }
+.btn--danger:hover { background-color: #8f3c45; }
+
+.form--inline {
+    display: inline-block;
+    margin-left: var(--space-xs); /* Jarak antara tombol Edit dan Hapus */
+}
+
+/* --- 4. CARD GRID & CARD STYLES --- */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.card {
+    background: var(--clr-light);
+    width: 300px; /* Lebar card sedikit lebih besar */
+    padding: var(--space-md);
+    border-radius: 8px;
+    
+    /* Shadow lebih halus, 'cleaner' */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--clr-border); /* Border tipis untuk pemisah visual */
+    
+    display: flex;
+    flex-direction: column;
+    white-space: normal;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+.card__header {
+    border-bottom: 1px solid var(--clr-border);
+    padding-bottom: var(--space-xs);
+    margin-bottom: var(--space-sm);
+}
+
+.card__title {
+    margin: 0;
+    font-size: 18px;
+    color: var(--clr-dark);
+}
+
+.card__subtitle {
+    margin: 4px 0 0 0;
+    font-size: 13px;
+    color: var(--clr-text);
+}
+
+.testimoni__content {
+    /* Menggunakan kelas spesifik untuk konten */
+    margin: 0 0 var(--space-sm) 0;
+    line-height: 1.5;
+    font-size: 15px;
+    flex-grow: 1; /* Konten mengisi sisa ruang */
+}
+
+.card__footer {
+    padding-top: var(--space-sm);
+    border-top: 1px solid var(--clr-border);
+
+}
+
+.testimoni__rating {
+    margin: 0 0 var(--space-sm) 0;
+    font-size: 14px;
+    color: var(--clr-text);
+}
+
+.testimoni__rating strong {
+    color: var(--clr-dark);
+}
+
+.card__actions {
+    /* Untuk menahan tombol */
+    display: flex;
+    gap: var(--space-xs);
+}
